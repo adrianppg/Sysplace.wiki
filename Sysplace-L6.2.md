@@ -1,6 +1,6 @@
 # L6.2 Öffentliche Zugänglichmachung der entwickelten Werkzeuge (Quellcode und Binärcode) über eine Website oder ein bestehendes Plugin-Vertriebssystem
 
-**Entwickelten Werzeuge **(Quellcode)
+**Entwickelten Werzeuge (Quellcode)**
 * [Gesture Framework](https://github.com/informatik-mannheim/gesture-framework): framework for easy integration of multiscreen interactions using gestures
 * [Mobile Car Configurator](https://github.com/informatik-mannheim/mobile-car-configurator): Android Version of the MMobile Configuration App
 * [Sysplace Pattern Catalog](https://github.com/informatik-mannheim/sysplace-pattern-catalog): sources for pattern descriptions elaborated in project SysPlace, including website generation scripts

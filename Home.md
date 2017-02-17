@@ -9,8 +9,9 @@
 * [Multiscreen Patterns](https://github.com/informatik-mannheim/thesis-multiscreen-patterns-model): thesis "Formales Modell zur Beschreibung geräteübergreifender Interaktionsmuster", Horst Schneider, WS2015/16
 * [MMobile iOS](https://github.com/adrianppg/MMobile): prototype for the MMobile Configurator App for iOS with the integrated Gesture Framework that includes the Stich, Swipe-to-Give, Pinch-to-Connect, and Spread-to-Disonnect Gestures. Additionally, the iBeacion-enabled components allow for the detection of Approach and Leave Gestures that in this case detect the proximity of the Virtual promoter to implement Grab-to-take Gestures. 
 * [Server Side Gesture Recognition](https://github.com/adrianppg/SysplaceSwipeServer): Re-usable server side detecting and delivering the integrated Gestures to the appropriate devices running the pervasive Gesture Framework. This version detects Stich, Swipe, Pinch, Spread, and Proximity Gestures. 
-* [Autologin in dem Digitalen Shopfloor Management mit NFC](https://github.com/adrianppg/Sysplace/Autologin): Automatische Anmeldung beim ValueStreamer (VS) mittels NFC mit einer Smartcard und einem NFC-Lesegerät (hier ACR122U USB NFC Reader). 
+* [Autologin in dem Digitalen Shopfloor Management mit NFC](https://github.com/marwesfur/Autologin): Automatische Anmeldung beim ValueStreamer (VS) mittels NFC mit einer Smartcard und einem NFC-Lesegerät (hier ACR122U USB NFC Reader). 
 * [Taskacquisition App](https://github.com/marwesfur/taskacquisition): Taskacquisition zur Erkennung der Approach-to-Connect und Leave-to-Disconnect Gesten.
+* [ReKo App](https://github.com/marwesfur/RekoApp): Mobile App to anychronously fill in the Actions required during a ReKo-Meeting.
 
 **Plugins**
 * [ICIDO plugin](https://github.com/informatik-mannheim/icido-plugin-sysplace) that enables communication between mobile car configurator and the KVE CAVE environment.

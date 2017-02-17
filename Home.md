@@ -1,4 +1,4 @@
-# L6.2 Öffentliche Zugänglichmachung der entwickelten Werkzeuge (Quellcode und Binärcode) über eine Website oder ein bestehendes Plugin-Vertriebssystem
+# Sysplace-L6.2 Öffentliche Zugänglichmachung der entwickelten Werkzeuge (Quellcode und Binärcode) über eine Website oder ein bestehendes Plugin-Vertriebssystem
 
 **Entwickelten Werzeuge (Quellcode)**
 * [Gesture Framework](https://github.com/informatik-mannheim/gesture-framework): framework for easy integration of multiscreen interactions using gestures
